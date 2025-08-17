@@ -1,0 +1,81 @@
+
+       .container {
+            max-width: 1200px;
+            margin-top: 4%;
+            margin-bottom: 4%;
+            margin-left: 12%;
+        }
+        .review {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+        #pk {
+            color: black;
+        }
+        #small {
+            font-size: 20px;
+        }
+        .subtitle {
+            text-align: center;
+            color: #7f8c8d;
+            max-width: 700px;
+            margin: 0 auto 40px;
+            line-height: 1.6;
+            MARGIN-TOP: 8PX;
+        }
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+        }
+        .project-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+        .card-image {
+            height: 180px;
+            overflow: hidden;
+        }
+        .card-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        .project-card:hover .card-image img {
+            transform: scale(1.05);
+        }
+        .card-content {
+            padding: 20px;
+        }
+        .card-category {
+            color: #3498db;
+            font-size: 14px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+        .card-title {
+            color: #2c3e50;
+            font-size: 18px;
+            font-weight: 600;
+            margin: 0;
+        }
+        @media (max-width: 1024px) {
+            .projects-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 600px) {
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+        }

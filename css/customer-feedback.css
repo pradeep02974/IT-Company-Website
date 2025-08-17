@@ -1,0 +1,303 @@
+/*What our customers say**/
+.testimonial-section {
+  display: flex;
+  flex-wrap: wrap;
+  background: #f8f9fa;
+  padding: 60px 30px;
+  gap: 40px;
+  position: relative;
+}
+.carousel-controls {
+  display: flex;
+  flex-direction: column; /* Stack buttons vertically */
+  align-items: center; /* Center horizontally */
+  justify-content: center;
+  position: absolute;
+  right: 20px; /* Adjust as needed */
+  top: 50%;
+  transform: translateY(-50%);
+  height: 100%;
+  gap: 8%; /* 6% vertical gap */
+}
+
+.carousel-controls button {
+  
+  border: none;
+  padding: 12px;
+  border-radius: 50%;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  
+}
+
+.carousel-controls button:hover {
+  background-color: var(--primary-dark);
+}
+
+
+/* Left Content */
+.left-content {
+  flex: 1 1 30%;
+  max-width: 450px;
+  margin-left: 4%;
+}
+
+.left-content .badge {
+  background-color: white;
+  color: #007bff;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 20px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.left-content h2 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.left-content p {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.left-content .read-more {
+  background: #007bff;
+  color: #fff;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.left-content .read-more:hover {
+  background: #2f81d9;
+}
+
+/* Vertical Divider with Up/Down Buttons */
+.vertical-hr{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  width: 2px;
+  background-color: #ddd;
+  height: auto;
+  position: relative;
+}
+
+
+.vertical-hr::after {
+  content: '';
+  width: 2px;
+  height: 100%;
+  background-color: inherit;
+  position: absolute;
+}
+
+.vertical-hr .control-btn {
+  background: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+  z-index: 2;
+}
+
+.vertical-hr .control-btn:hover {
+  background: #0056b3;
+}
+
+/* Right Content */
+.right-content {
+  flex: 1 1 50%;
+  position: relative;
+  margin-right: 4%;
+}
+
+.quote {
+  font-size: 2rem;
+  color: #007bff;
+  margin-bottom: 20px;
+}
+
+.testimonial-carousel {
+  position: relative;
+  overflow: hidden;
+}
+
+.testimonial {
+  display: none;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.testimonial.active {
+  display: block;
+}
+
+.testimonial p {
+  font-style: italic;
+  font-size: 1.1rem;
+  color: #444;
+  margin-bottom: 15px;
+}
+
+.stars {
+  color: #ffc107;
+  margin-bottom: 15px;
+}
+
+.client-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.client-info img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.client-info h4 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #222;
+}
+
+.client-info span {
+  font-size: 0.9rem;
+  color: #888;
+}
+
+.carousel-controls {
+  margin-top: 30px;
+  margin-right: 100%;
+}
+
+.carousel-controls button {
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  margin: 0 5px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s;
+  margin-right: -113px;
+}
+
+.carousel-controls button:hover {
+  background: #0056b3;
+}
+
+.carousel-dots {
+  margin-top: 15px;
+}
+
+.carousel-dots span {
+  display: inline-block;
+  height: 12px;
+  width: 12px;
+  margin: 0 5px;
+  background-color: #ccc;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.carousel-dots span.active {
+  background-color: #007bff;
+}
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .testimonial-section {
+    flex-direction: column;
+  }
+
+  .vertical-hr {
+    display: none;
+  }
+}
+
+  /* contact us**/
+  .contact-banner {
+      background-image: url('/images/contact.jpg');
+      background-size: cover;
+      background-position: center;
+      padding: 100px 20px;
+      text-align: center;
+      position: relative;
+      color: white;
+    }
+
+    .contact-banner::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.4);
+      z-index: 1;
+    }
+
+    .contact-banner h2 {
+      position: relative;
+      z-index: 2;
+      font-size: 2.5em;
+      margin-bottom: 20px;
+    }
+
+    .contact-btn {
+      position: relative;
+      z-index: 2;
+      padding: 15px 35px;
+      font-size: 1.1em;
+      background: #007bff;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .contact-btn:hover {
+      background: #0056b3;
+    }
+
+    @media (max-width: 600px) {
+      .contact-banner h2 {
+        font-size: 1.8em;
+      }
+      .contact-btn {
+        padding: 12px 25px;
+        font-size: 1em;
+      }
+    }

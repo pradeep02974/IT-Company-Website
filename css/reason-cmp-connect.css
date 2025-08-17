@@ -1,0 +1,156 @@
+body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+
+    .reasons-section {
+      padding: 60px 20px;
+      background-color: #fff;
+    }
+
+    .container1 {
+      max-width: 1200px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .section-heading {
+      font-size: 1.6rem;
+      margin-bottom: 40px;
+      color: #333;
+    }
+
+    .highlight {
+      color: #4380ef;
+      font-weight: bold;
+    }
+
+    .reasons-grid {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .reason-card {
+      flex: 1;
+      background: #f9f9f9;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.5s ease, transform 0.5s ease, background-color 0.3s ease, color 0.3s ease;
+      cursor: pointer;
+    }
+
+    .reason-card.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reason-card:hover {
+      background-color: #e0f7ff;
+      color: #333;
+    }
+
+    .reason-card:hover .reason-icon i {
+      color: #006699;
+    }
+
+    .reason-card:hover h3,
+    .reason-card:hover p {
+      color: #333;
+    }
+
+    .reason-card.active {
+      background-color: #0099CC;
+      color: #fff;
+    }
+
+    .reason-card.active .reason-icon i {
+      color: #fff;
+    }
+
+    .reason-card.active h3,
+    .reason-card.active p {
+      color: #fff;
+    }
+
+    .reason-icon {
+      font-size: 1.6rem;
+      color: #0099CC;
+      margin-bottom: 15px;
+      transition: color 0.3s ease;
+    }
+
+    .reason-card h3 {
+      font-size: 1.25rem;
+      margin: 10px 0;
+      color: #333;
+      transition: color 0.3s ease;
+    }
+
+    .reason-card p {
+      font-size: 1rem;
+      color: #666;
+      transition: color 0.3s ease;
+    }
+
+    .contact-section {
+      text-align: center;
+      padding: 20px;
+      background-color: #0099CC;
+    }
+
+    .contact-button {
+      display: inline-flex;
+      align-items: center;
+      padding: 10px 20px;
+      background-color: #fff;
+      color: #0099CC;
+      border: none;
+      border-radius: 5px;
+      font-size: 1.2rem;
+      font-weight: bold;
+      cursor: pointer;
+      transition: transform 0.3s ease, background-color 0.3s ease;
+    }
+
+    .contact-button i {
+      font-size: 1.25rem;
+      margin-right: 8px;
+    }
+
+    .contact-button:hover {
+      background-color: #e0f7ff;
+      animation: envelopeShake 0.5s ease-in-out;
+    }
+
+    @keyframes envelopeShake {
+      0%, 100% { transform: rotate(0deg); }
+      25% { transform: rotate(-10deg); }
+      75% { transform: rotate(10deg); }
+    }
+
+    @media (max-width: 768px) {
+      .reasons-grid {
+        flex-direction: column;
+      }
+
+      .reason-card {
+        flex: none;
+      }
+
+      .section-heading {
+        font-size: 2rem;
+      }
+
+      .contact-button {
+        font-size: 1rem;
+        padding: 8px 16px;
+      }
+    }

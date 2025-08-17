@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/agilesolutions.co.in/Services/services.css">
+</head>
+<body>
+  <!-- Hero -->
+  <section class="about-hero-banner"> 
+    <div class="overlay">
+      <h1>Best the SEO Packages Company in Jaipur</h1>
+    </div>
+  </section>
+  <section class="packages-section">
+  <h2 class="section-heading">SEO Packages</h2>
+  <div class="packages-container">
+
+    <!-- Silver Plan -->
+    <div class="package-card">
+      <div class="plan-title">Silver Plan</div>
+      <div class="price">₹8,000 INR <span class="month">/Monthly</span></div>
+      <ul class="feature-list">
+        <li><i class="fa-sharp fa-solid fa-check"></i> No. of Keywords – Up to 10</li>
+        <li><i class="fa-sharp fa-solid fa-check"></i> Keywords Guarantee in Top 10–25%</li>
+        <li><i class="fa-sharp fa-solid fa-check"></i> Keywords Research</li>
+        <li><i class="fa-sharp fa-solid fa-check"></i> Initial Review & Analysis</li>
+        <li><i class="fa-sharp fa-solid fa-check"></i> Competitors Analysis</li>
+        <li><i class="fa-sharp fa-solid fa-check"></i> On-Page Optimization</li>
+        <li><i class="fa-sharp fa-solid fa-check"></i> Link Building</li>
+        <li><i class="fa-sharp fa-solid fa-check"></i> Content Marketing</li>
+        <li><i class="fa-sharp fa-solid fa-check"></i> Local Search Optimization</li>
+        <li><i class="fa-sharp fa-solid fa-check"></i> Monthly Reporting</li>
+      </ul>
+      <a href="/agilesolutions.co.in/services/contacts-us.html" class="btn-service">Get This Service</a>
+    </div>
+
+    <!-- Gold Plan -->
+    <div class="package-card">
+      <div class="plan-title">Gold Plan</div>
+      <div class="price">₹15,000 INR<span class="month"> /Monthly</span></div>
+      <ul class="feature-list">
+        <li><i class="fa-sharp fa-solid fa-check"></i> No. of Keywords – Up to 20</li>
+        <li><i class="fa-sharp fa-solid fa-check"></i> Keywords Guarantee in Top 10–40%</li>
+        <li><i class="fa-sharp fa-solid fa-check"></i> Keywords Research</li>
+        <li><i class="fa-sharp fa-solid fa-check"></i> Initial Review & Analysis</li>
+        <li><i class="fa-sharp fa-solid fa-check"></i> Competitors Analysis</li>
+        <li><i class="fa-sharp fa-solid fa-check"></i> On-Page Optimization</li>
+        <li><i class="fa-sharp fa-solid fa-check"></i> Schema & Structured Data Markup</li>
+        <li><i class="fa-sharp fa-solid fa-check"></i> Link Building Weekly</li>
+        <li><i class="fa-sharp fa-solid fa-check"></i> Content Marketing</li>
+        <li><i class="fa-sharp fa-solid fa-check"></i> Local Search Optimization</li>
+        <li><i class="fa-sharp fa-solid fa-check"></i> Social Media Marketing</li>
+        <li><i class="fa-sharp fa-solid fa-check"></i> Guest Posting</li>
+        <li><i class="fa-sharp fa-solid fa-check"></i> Press Release</li>
+        <li><i class="fa-sharp fa-solid fa-check"></i> Monthly Reporting</li>
+      </ul>
+      <a href="/agilesolutions.co.in/services/contacts-us.html" class="btn-service">Get This Service</a>
+    </div>
+
+    <!-- Diamond Plan -->
+    <div class="package-card">
+      <div class="plan-title">Diamond Plan</div>
+      <div class="price">₹26,000 INR <span class="month"> /Monthly</span></div>
+      <ul class="feature-list">
+        <li><i class="fa-sharp fa-solid fa-check"></i> No. of Keywords – Up to 40</li>
+        <li><i class="fa-sharp fa-solid fa-check"></i> Keywords Guarantee in Top 10–50%</li>
+        <li><i class="fa-sharp fa-solid fa-check"></i> Keywords Research</li>
+        <li><i class="fa-sharp fa-solid fa-check"></i> Initial Review & Analysis</li>
+        <li><i class="fa-sharp fa-solid fa-check"></i> Competitors Analysis</li>
+        <li><i class="fa-sharp fa-solid fa-check"></i> On-Page Optimization</li>
+        <li><i class="fa-sharp fa-solid fa-check"></i> Schema & Structured Data Markup</li>
+        <li><i class="fa-sharp fa-solid fa-check"></i> Link Building</li>
+        <li><i class="fa-sharp fa-solid fa-check"></i> Content Marketing</li>
+        <li><i class="fa-sharp fa-solid fa-check"></i> Local Search Optimization</li>
+        <li><i class="fa-sharp fa-solid fa-check"></i> Social Media Marketing</li>
+        <li><i class="fa-sharp fa-solid fa-check"></i> Video Marketing</li>
+        <li><i class="fa-sharp fa-solid fa-check"></i> Guest Posting</li>
+        <li><i class="fa-sharp fa-solid fa-check"></i> Press Release</li>
+        <li><i class="fa-sharp fa-solid fa-check"></i> Monthly 2 Reporting</li>
+      </ul>
+      <a href="/agilesolutions.co.in/services/contacts-us.html" class="btn-service">Get This Service</a>
+    </div>
+
+  </div>
+</section>
+
+  <main>
+  <section class="contact-banner">
+    <h2>Let's Talk About Your SEO Packages</h2>
+    <a href="/agilesolutions.co.in/services/contacts-us.html"><button class="contact-btn">Contact Us</button></a>
+  </section>
+  </main>
+
+  <!-- add footer & header -->
+  <div id="header-placeholder"></div>
+  <div id="footer-placeholder"></div>
+
+  <!-- Load Header and Footer from external files -->
+  <script>
+    // Load Header
+    fetch("/includes/header.html")
+      .then(res => res.text())
+      .then(data => {
+        document.getElementById("header-placeholder").innerHTML = data;
+      })
+      .catch(err => console.error("Error loading header:", err));
+
+    // Load Footer
+    fetch("/includes/footer.html")
+      .then(res => res.text())
+      .then(data => {
+        document.getElementById("footer-placeholder").innerHTML = data;
+      })
+      .catch(err => console.error("Error loading footer:", err));
+
+    // Add favicon
+    const link = document.createElement("link");
+    link.rel = "icon";
+    link.type = "image/png";
+    link.href = "/images/pavicon.png";
+    document.head.appendChild(link);
+  </script>
+
+  <script src="/agilesolutions.co.in/Services/services.js"></script>
+  <script src="/includes/hf.js"></script>
+  <script src="/includes/whatsapp-api.js"></script>
+</body>
+</html>

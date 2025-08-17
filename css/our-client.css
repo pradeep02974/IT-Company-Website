@@ -1,0 +1,56 @@
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            text-align: center;
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 40px;
+        }
+        .clients-grid {
+            display: flex;
+            flex-direction: row;
+            overflow-x: hidden; /* Hide scrollbar for cleaner look */
+            gap: 20px;
+            padding: 20px;
+            white-space: nowrap;
+            position: relative;
+        }
+        .client-card {
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+            flex: 0 0 200px;
+            display: inline-block;
+        }
+        .client-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+        .client-card img {
+            width: 300px;
+            height: 97px;
+            object-fit: contain;
+            margin-left: -47px;
+      
+        }
+        .client-card p {
+            margin: 10px 0;
+            color: #333;
+            font-weight: bold;
+            .brief {
+              margin-top: -47;
+            }
+        }
+        @media (max-width: 600px) {
+            .client-card {
+                flex: 0 0 150px;
+            }
+            .client-card img {
+                height: 100px;
+            }
+        }
